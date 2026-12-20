@@ -20,7 +20,6 @@ genre patterns, country representation and release trends.
 - Created calculated measures using DAX.
 
 ## 📊 Dashboard Preview
-## 📊 Dashboard Preview
 
 ### Dashboard 1
 ![Netflix Dashboard 1](Screenshot%202026-11-04%20135828.png)
